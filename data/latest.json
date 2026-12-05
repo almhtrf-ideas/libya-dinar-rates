@@ -1,128 +1,14 @@
 {
-  "generated_at": "2026-12-04T16:39:07Z",
+  "generated_at": "2026-12-05T10:39:23Z",
   "parallel": {
-    "article_url": "https://www.libyaakhbar.com/business-news/2932467.html",
-    "article_title": "تغيير جديد.. ارتفاع أسعار صرف العملات الأجنبية مقابل الدينار في السوق الموازي (الجمعة 4 ديسمبر 2026)",
+    "article_url": "https://libyandinars.com/souq-al-mushir",
+    "article_title": "سعر الدولار في سوق المشير اليوم | Libyan Dinars",
     "rates": [
       {
         "key": "USD_CASH",
-        "label": "دولار أمريكي — كاش طرابلس",
-        "value": 11.34,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "USD_CASH_BENGHAZI",
-        "label": "دولار أمريكي — كاش بنغازي",
-        "value": 11.34,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "USD_CASH_ZLITEN",
-        "label": "دولار أمريكي — كاش زليتن",
-        "value": 11.34,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "EUR_CASH",
-        "label": "يورو — كاش",
-        "value": 12.29,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "GBP_CASH",
-        "label": "جنيه إسترليني — كاش",
-        "value": 14.5,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "TND_CASH",
-        "label": "الدينار التونسي — كاش",
-        "value": 3.15,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "JOD_CASH",
-        "label": "الدينار الأردني — كاش",
-        "value": 12.4,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "TRY_CASH",
-        "label": "الليرة التركية — كاش",
-        "value": 0.195,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "EGP_CASH",
-        "label": "الجنيه المصري — كاش",
-        "value": 0.165,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "USD_TRANSFER_TURKEY",
-        "label": "دولار أمريكي — حوالة إلى تركيا",
-        "value": 11.48,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "USD_TRANSFER_DUBAI",
-        "label": "دولار أمريكي — حوالة إلى دبي",
-        "value": 11.46,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "USD_CHEQUE_TRADE_DEVELOPMENT",
-        "label": "دولار أمريكي — صك مصرف التجارة والتنمية",
-        "value": 11.67,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "USD_CHEQUE_WAHDA",
-        "label": "دولار أمريكي — صك مصرف الوحدة",
-        "value": 11.67,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "USD_CHEQUE_JUMHOURIYA",
-        "label": "دولار أمريكي — صك مصرف الجمهورية",
-        "value": 11.66,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "USD_CHEQUE_NATIONAL_COMMERCIAL",
-        "label": "دولار أمريكي — صك المصرف التجاري الوطني",
-        "value": 11.66,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "USD_CHEQUE_DEVELOPMENT_BENGHAZI",
-        "label": "دولار أمريكي — صك مصرف التنمية (بنغازي)",
-        "value": 11.67,
-        "detail": "2026-12-04 12:33"
-      },
-      {
-        "key": "GOLD_18K",
-        "label": "ذهب عيار 18 (غرام)",
-        "value": 1020.0,
-        "detail": "دينار ليبي/غرام — 2026-12-04 12:33"
-      },
-      {
-        "key": "GOLD_21K",
-        "label": "ذهب عيار 21 (غرام)",
-        "value": 1190.0,
-        "detail": "دينار ليبي/غرام — 2026-12-04 12:33"
-      },
-      {
-        "key": "GOLD_MINT",
-        "label": "ذهب مسبوك (غرام)",
-        "value": 1035.0,
-        "detail": "دينار ليبي/غرام — 2026-12-04 12:33"
-      },
-      {
-        "key": "SILVER_TURKISH",
-        "label": "فضة تركية مسبوكة (غرام)",
-        "value": 16.2,
-        "detail": "دينار ليبي/غرام — 2026-12-04 12:33"
+        "label": "دولار أمريكي — السعر المرجعي العام",
+        "value": 11.32,
+        "detail": "2026-12-05 12:36"
       }
     ]
   },
@@ -311,5 +197,5 @@
       }
     ]
   },
-  "reference_usd": 11.34
+  "reference_usd": 11.32
 }
