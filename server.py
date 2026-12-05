@@ -95,9 +95,7 @@ def _maybe_refresh():
             return
         _last_refresh_attempt = now
         try:
-            par, off = scraper.scrape_all()
-            scraper.save_cache("rates.json", par)
-            scraper.save_cache("central-bank.json", off)
+            scraper.refresh_all()  # يكتب فقط عند تغيّر القيم، ويعلّم stale عند الفشل
         except Exception:
             pass  # يبقى الكاش القديم؛ تُعلَّم الحالة stale في الردود
 

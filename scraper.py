@@ -23,6 +23,8 @@ Dinar Rates API — scrapers (واجهة أسعار الدينار)
 import json
 import os
 import re
+import sys
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -31,6 +33,7 @@ DATA_DIR = os.path.join(BASE_DIR, "data")
 
 CBL_URL = "https://cbl.gov.ly/currency-exchange-rates/"
 MUSHIR_URL = "https://libyandinars.com/souq-al-mushir"
+REFERENCE_URL = "https://libyandinars.com/usd"
 AKHBAR_LIST_URL = "https://www.libyaakhbar.com/business-news/"
 
 USER_AGENT = "DinarRatesAPI/1.0 (local clone; educational/personal use)"
@@ -379,74 +382,252 @@ def parse_akhbar_article(html, url):
     return snap
 
 
+PRIMARY_SOURCE = "libyaakhbar.com (المشهد - سوق طرابلس)"
+REFERENCE_SOURCE = "libyandinars.com (مرجع عام - غير مؤكد)"
+
+# قاعدة التأكيد للموازي: لا يُنشر سعر متغيّر إلا إذا اتفق المصدران
+# خلال 0.05. فوق 0.15 يُعلَّم "unconfirmed". بينهما "pending".
+# في كل الحالات غير المؤكدة نُبقي آخر قيمة صالحة ونعلّمها stale.
+CONFIRM_TOLERANCE = 0.05
+REJECT_TOLERANCE = 0.15
+
+# حقول زمنية أو مشتقة من الوقت: لا تُعدّ "تغيّراً في القيم".
+# لذلك لا يُكتب الملف (ولا يُحدَّث في git) إلا عند تغيّر قيمة فعلية.
+# تفاصيل فحص المصدرين (فرق، أسباب) لا تُعدّ تغيّراً وحدها؛ تغيّر الحالة يُعدّ.
+SIGNATURE_EXCLUDE = {"last_sync_at", "checked_at", "generated_at",
+                     "fetched_at", "observed_at", "fresh",
+                     "confirmation", "parallel_check"}
+
+
+def error_code(exc):
+    """رمز قصير لسبب الفشل بلا نص خام ولا روابط."""
+    if isinstance(exc, urllib.error.HTTPError):
+        return "http_%d" % exc.code
+    if isinstance(exc, (urllib.error.URLError, OSError)):
+        return "network"
+    return "parse"
+
+
+def _signature(obj):
+    if isinstance(obj, dict):
+        return {k: _signature(v) for k, v in obj.items()
+                if k not in SIGNATURE_EXCLUDE}
+    if isinstance(obj, list):
+        return [_signature(v) for v in obj]
+    return obj
+
+
+def save_if_changed(name, data):
+    """يكتب الملف فقط إذا تغيّرت القيم (وليس الأوقات). يعيد True عند الكتابة."""
+    old = load_cache(name)
+    if old is not None and _signature(old) == _signature(data):
+        return False
+    save_cache(name, data)
+    return True
+
+
+# ------------------------------------------------------ الموازي: المشهد
 def scrape_akhbar_parallel():
-    """يجلب أحدث مقال أسعار موازية من المشهد."""
+    """المصدر الأساسي: أحدث مقال أسعار سوق موازي من المشهد."""
     listing = fetch(AKHBAR_LIST_URL)
     url, title = find_latest_price_article(listing)
     if not url:
         raise ValueError("akhbar: no price article in listing")
-    return parse_akhbar_article(fetch(url), url)
+    snap = parse_akhbar_article(fetch(url), url)
+    for row in snap["rates"]:
+        row["source"] = PRIMARY_SOURCE
+        row["url"] = url
+    snap["article_title"] = title
+    return snap
 
 
-# ------------------------------------------------- الموازي: مرجع libyandinars
-def parse_mushir_reference(html):
-    """سعر مرجعي عام واحد من libyandinars.com مع وقت جمعه."""
+def tripoli_usd_cash(rows):
+    """سعر الدولار الكاش في طرابلس من صفوف السعر، أو None."""
+    for row in rows or []:
+        if (row.get("currency") == "USD" and row.get("market_type") == "cash"
+                and "طرابلس" in (row.get("description") or "")):
+            try:
+                return float(row["rate"])
+            except (KeyError, TypeError, ValueError):
+                return None
+    return None
+
+
+# ------------------------------------------- المرجع: libyandinars (غير مؤكد)
+def parse_reference(html, url=REFERENCE_URL):
+    """سعر مرجعي عام للدولار مع وقت جمعه. لا يُنشر وحده أبداً."""
     m = re.search(
         r'ld-parallel-strip__price[^>]*>\s*([\d.]+)\s*<span>LYD</span>', html)
     if not m:
         m = re.search(r'id="seo-price">\s*([\d.]+)\s*د\.ل', html)
     if not m:
-        raise ValueError("mushir: price not found")
+        raise ValueError("reference: price not found")
     t = re.search(r'<time datetime="([^"]+)"', html)
-    observed_at = t.group(1) if t else now_iso()
-    price = float(m.group(1))
-    row = _rate_row("USD", "USD", "نقدي",
-                    "دولار أمريكي — السعر المرجعي العام",
-                    price, "cash", observed_at)
-    return {
-        "source": "libyandinars.com (مرجع عام)",
-        "source_url": MUSHIR_URL,
-        "mode": "reference_price",
-        "last_sync_at": now_iso(),
-        "count": 1,
-        "with_price": 1,
-        "rates": [row],
-        "freshness_status": _freshness(observed_at),
-        "stale": _freshness(observed_at) == "stale",
-        "collection_method": "public_page",
-        "collection_origin": "local_scraper",
-        "notes": [
-            "السعر المعروض مرجع عام للسوق الموازي، وليس تسعيرة مستقلة "
-            "مؤكدة لسوق المشير، ولا يوجد فيه تقسيم كاش/صك/تحويل.",
-        ],
-        "fresh_count": 1 if row["fresh"] else 0,
+    if not t:
+        raise ValueError("reference: no time found")
+    return {"source": REFERENCE_SOURCE, "url": url,
+            "rate": float(m.group(1)), "observed_at": t.group(1)}
+
+
+def fetch_reference():
+    return parse_reference(fetch(REFERENCE_URL), REFERENCE_URL)
+
+
+def _official_usd_average(official):
+    for r in (official or {}).get("rates", []):
+        if r.get("currency") == "USD":
+            try:
+                return float(r["rate"])
+            except (KeyError, TypeError, ValueError):
+                return None
+    return None
+
+
+# ------------------------------------------------------- تحديث الموازي
+def refresh_parallel(official_usd):
+    """يجلب المصدرين ويقرر النشر. يعيد (تقرير، تغيّر_الملف)."""
+    store = load_cache("rates.json") or {}
+    last_rows = [dict(r) for r in store.get("rates", [])]
+    last_val = tripoli_usd_cash(last_rows)
+    checked = now_iso()
+
+    confirmation = {
+        "primary": {"source": PRIMARY_SOURCE, "ok": False, "error": None,
+                    "rate": None, "observed_at": None},
+        "reference": {"source": REFERENCE_SOURCE, "url": REFERENCE_URL,
+                      "ok": False, "error": None, "rate": None,
+                      "observed_at": None},
+        "tolerance": CONFIRM_TOLERANCE,
+        "reject_above": REJECT_TOLERANCE,
+        "difference": None,
+        "reasons": [],
     }
 
-
-def scrape_mushir_parallel():
-    """يجلب السعر المرجعي العام (احتياطي عند تعذر المشهد)."""
-    return parse_mushir_reference(fetch(MUSHIR_URL))
-
-
-# ------------------------------------------------------------------ عام
-def scrape_parallel():
-    """الموازي: المشهد أولاً، وlibyandinars احتياطياً."""
+    primary = None
+    p_val = None
     try:
-        return scrape_akhbar_parallel()
-    except Exception as exc:  # noqa: BLE001 - أي فشل -> جرّب الاحتياطي
-        try:
-            snap = scrape_mushir_parallel()
-            snap["notes"].append(
-                "تعذّر جلب مقال المشهد (%s) فاستُخدم المرجع العام." % exc)
-            return snap
-        except Exception as exc2:  # noqa: BLE001
-            raise RuntimeError(
-                "parallel sources failed: %s / %s" % (exc, exc2))
+        primary = scrape_akhbar_parallel()
+        p_val = tripoli_usd_cash(primary["rates"])
+        if p_val is None:
+            raise ValueError("no Tripoli cash price")
+        confirmation["primary"].update(
+            ok=True, rate=p_val,
+            observed_at=primary["rates"][0].get("observed_at"))
+    except Exception as exc:  # noqa: BLE001 - نسجل السبب ونبقي القيمة
+        primary = None
+        confirmation["primary"]["error"] = error_code(exc)
+        print(f"[parallel] primary failed: {confirmation['primary']['error']}",
+              file=sys.stderr)
+
+    reference = None
+    try:
+        reference = fetch_reference()
+        confirmation["reference"].update(
+            ok=True, rate=reference["rate"],
+            observed_at=reference["observed_at"])
+    except Exception as exc:  # noqa: BLE001
+        confirmation["reference"]["error"] = error_code(exc)
+        print(f"[parallel] reference failed: "
+              f"{confirmation['reference']['error']}", file=sys.stderr)
+
+    publish = False
+    if primary is None or reference is None:
+        status = "stale"
+        confirmation["reasons"].append(
+            "مصدر غير متاح، نعرض آخر قيمة صالحة ونعلّمها متأخرة")
+    else:
+        diff = abs(p_val - reference["rate"])
+        confirmation["difference"] = round(diff, 4)
+        if official_usd is not None and p_val <= official_usd:
+            status = "unconfirmed"
+            confirmation["reasons"].append("الموازي ليس أعلى من الرسمي")
+        elif diff > REJECT_TOLERANCE:
+            status = "unconfirmed"
+            confirmation["reasons"].append(
+                "الفرق بين المصدرين أكثر من 0.15")
+        elif diff > CONFIRM_TOLERANCE:
+            status = "pending"
+            confirmation["reasons"].append(
+                "الفرق بين المصدرين أكثر من 0.05")
+        else:
+            status = "confirmed"
+            publish = last_val is None or abs(p_val - last_val) >= 1e-9
+
+    if publish:
+        rows = [dict(r) for r in primary["rates"]]
+        metals = primary.get("metals")
+        source, source_url = PRIMARY_SOURCE, primary["source_url"]
+        article_title = primary.get("article_title")
+        last_sync = checked
+    else:
+        rows = last_rows
+        metals = store.get("metals")
+        source = store.get("source") or PRIMARY_SOURCE
+        source_url = store.get("source_url")
+        article_title = store.get("article_title")
+        last_sync = checked if status == "confirmed" else store.get("last_sync_at")
+
+    for row in rows:
+        row.setdefault("source", source)
+        row.setdefault("url", source_url)
+        row["status"] = status
+        row["stale"] = status != "confirmed"
+        row["fresh"] = _is_fresh(row.get("observed_at"))
+
+    new = {
+        "source": source,
+        "source_url": source_url,
+        "article_title": article_title,
+        "mode": "news_article",
+        "status": status,
+        "stale": status != "confirmed",
+        "last_sync_at": last_sync,
+        "checked_at": checked,
+        "count": len(rows),
+        "with_price": len(rows),
+        "fresh_count": sum(1 for r in rows if r["fresh"]),
+        "rates": rows,
+        "metals": metals,
+        "confirmation": confirmation,
+        "notes": [
+            "المصدر الأساسي سوق طرابلس (المشير). السعر لا يُنشر إلا إذا "
+            "اتفق المصدران خلال 0.05. عند تعذّر المصدر نعرض آخر قيمة صالحة "
+            "ونعلّمها متأخرة.",
+            "أسعار استرشادية وليست عرض بيع أو شراء. كل سعر مرفق بوقت نشره.",
+        ],
+    }
+    changed = save_if_changed("rates.json", new)
+    return new, changed
 
 
-def scrape_all():
-    """يجلب المصدرين معاً. يعيد (parallel, official)."""
-    return scrape_parallel(), scrape_official()
+# ------------------------------------------------------- تحديث الرسمي
+def refresh_official():
+    """نشرة المركزي. عند الفشل نبقي آخر نشرة ونعلّمها stale."""
+    old = load_cache("central-bank.json")
+    try:
+        snap = scrape_official()
+        changed = save_if_changed("central-bank.json", snap)
+        return snap, changed, {"ok": True, "error": None}
+    except Exception as exc:  # noqa: BLE001
+        code = error_code(exc)
+        print(f"[official] FAILED: {code}", file=sys.stderr)
+        if old is None:
+            return None, False, {"ok": False, "error": code}
+        old = dict(old)
+        old["stale"] = True
+        changed = save_if_changed("central-bank.json", old)
+        return old, changed, {"ok": False, "error": code}
+
+
+def refresh_all():
+    """يجلب الرسمي ثم الموازي (لمقارنة الموازي بالرسمي). يعيد تقريراً."""
+    official, off_changed, off_status = refresh_official()
+    parallel, par_changed = refresh_parallel(_official_usd_average(official))
+    return {
+        "official": official, "official_changed": off_changed,
+        "official_status": off_status,
+        "parallel": parallel, "parallel_changed": par_changed,
+    }
 
 
 # ------------------------------------------------------------- التخزين
@@ -466,4 +647,5 @@ def save_cache(name, data):
     path = os.path.join(DATA_DIR, name)
     with open(path, "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
     return path

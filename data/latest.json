@@ -1,19 +1,298 @@
 {
-  "generated_at": "2026-12-05T10:43:01Z",
+  "generated_at": "2026-12-05T12:51:34Z",
+  "stale": true,
+  "health": {
+    "generated_at": "2026-12-05T12:51:34Z",
+    "stale": true,
+    "parallel_status": "stale",
+    "parallel_count": 20,
+    "official_count": 20,
+    "official_effective_date": "2026-12-03",
+    "news_count": 5,
+    "news_within_24h": false,
+    "sources": [
+      {
+        "name": "libyaakhbar.com",
+        "role": "parallel primary",
+        "ok": false
+      },
+      {
+        "name": "libyandinars.com",
+        "role": "parallel reference",
+        "ok": true
+      },
+      {
+        "name": "cbl.gov.ly",
+        "role": "official",
+        "ok": true
+      },
+      {
+        "name": "news",
+        "role": "news",
+        "ok": true
+      }
+    ]
+  },
   "parallel": {
-    "article_url": "https://libyandinars.com/souq-al-mushir",
-    "article_title": "سعر الدولار في سوق المشير اليوم | Libyan Dinars",
+    "status": "stale",
+    "stale": true,
+    "source": "libyaakhbar.com (المشهد)",
+    "article_url": "https://www.libyaakhbar.com/business-news/2932467.html",
+    "article_title": "تغيير جديد.. ارتفاع أسعار صرف العملات الأجنبية مقابل الدينار في السوق الموازي (الجمعة 4 ديسمبر 2026)",
+    "last_sync_at": "2026-12-04T16:17:38Z",
+    "checked_at": "2026-12-05T12:51:33Z",
     "rates": [
       {
         "key": "USD_CASH",
-        "label": "دولار أمريكي — السعر المرجعي العام",
-        "value": 11.32,
-        "detail": "2026-12-05 12:36"
+        "label": "دولار أمريكي — كاش طرابلس",
+        "value": 11.34,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "USD_CASH_BENGHAZI",
+        "label": "دولار أمريكي — كاش بنغازي",
+        "value": 11.34,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "USD_CASH_ZLITEN",
+        "label": "دولار أمريكي — كاش زليتن",
+        "value": 11.34,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "EUR_CASH",
+        "label": "يورو — كاش",
+        "value": 12.29,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "GBP_CASH",
+        "label": "جنيه إسترليني — كاش",
+        "value": 14.5,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "TND_CASH",
+        "label": "الدينار التونسي — كاش",
+        "value": 3.15,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "JOD_CASH",
+        "label": "الدينار الأردني — كاش",
+        "value": 12.4,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "TRY_CASH",
+        "label": "الليرة التركية — كاش",
+        "value": 0.195,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "EGP_CASH",
+        "label": "الجنيه المصري — كاش",
+        "value": 0.165,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "USD_TRANSFER_TURKEY",
+        "label": "دولار أمريكي — حوالة إلى تركيا",
+        "value": 11.48,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "USD_TRANSFER_DUBAI",
+        "label": "دولار أمريكي — حوالة إلى دبي",
+        "value": 11.46,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "USD_CHEQUE_TRADE_DEVELOPMENT",
+        "label": "دولار أمريكي — صك مصرف التجارة والتنمية",
+        "value": 11.67,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "USD_CHEQUE_WAHDA",
+        "label": "دولار أمريكي — صك مصرف الوحدة",
+        "value": 11.67,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "USD_CHEQUE_JUMHOURIYA",
+        "label": "دولار أمريكي — صك مصرف الجمهورية",
+        "value": 11.66,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "USD_CHEQUE_NATIONAL_COMMERCIAL",
+        "label": "دولار أمريكي — صك المصرف التجاري الوطني",
+        "value": 11.66,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "USD_CHEQUE_DEVELOPMENT_BENGHAZI",
+        "label": "دولار أمريكي — صك مصرف التنمية (بنغازي)",
+        "value": 11.67,
+        "detail": "2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "GOLD_18K",
+        "label": "ذهب عيار 18 (غرام)",
+        "value": 1020.0,
+        "detail": "دينار ليبي/غرام — 2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "GOLD_21K",
+        "label": "ذهب عيار 21 (غرام)",
+        "value": 1190.0,
+        "detail": "دينار ليبي/غرام — 2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "GOLD_MINT",
+        "label": "ذهب مسبوك (غرام)",
+        "value": 1035.0,
+        "detail": "دينار ليبي/غرام — 2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
+      },
+      {
+        "key": "SILVER_TURKISH",
+        "label": "فضة تركية مسبوكة (غرام)",
+        "value": 16.2,
+        "detail": "دينار ليبي/غرام — 2026-12-04 12:33",
+        "observed_at": "2026-12-04T12:33:10+02:00",
+        "source": "libyaakhbar.com (المشهد)",
+        "url": "https://www.libyaakhbar.com/business-news/2932467.html",
+        "status": "stale",
+        "stale": true
       }
+    ]
+  },
+  "parallel_check": {
+    "status": "stale",
+    "primary": {
+      "source": "libyaakhbar.com (المشهد - سوق طرابلس)",
+      "ok": false,
+      "error": "http_403",
+      "rate": null,
+      "observed_at": null
+    },
+    "reference": {
+      "source": "libyandinars.com (مرجع عام - غير مؤكد)",
+      "url": "https://libyandinars.com/usd",
+      "ok": true,
+      "error": null,
+      "rate": 11.47,
+      "observed_at": "2026-12-05T14:42:25+02:00"
+    },
+    "difference": null,
+    "tolerance": 0.05,
+    "reject_above": 0.15,
+    "reasons": [
+      "مصدر غير متاح، نعرض آخر قيمة صالحة ونعلّمها متأخرة"
     ]
   },
   "official": {
     "effective_date": "2026-12-03",
+    "source": "Central Bank of Libya",
+    "url": "https://cbl.gov.ly/currency-exchange-rates/",
+    "stale": false,
     "rates": [
       {
         "code": "USD",
@@ -197,5 +476,5 @@
       }
     ]
   },
-  "reference_usd": 11.32
+  "reference_usd": 11.34
 }

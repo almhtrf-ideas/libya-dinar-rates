@@ -1,34 +1,39 @@
 {
+  "count": 5,
+  "newest_date": "2026-12-03",
+  "newer_than_24h": false,
+  "flag": "no_item_newer_than_24h",
   "items": [
     {
       "title": "LIA, LAFICO strengthen asset protection through Bank ABC deal",
-      "url": "https://libyaobserver.ly/economy/lia-lafico-strengthen-asset-protection-through-bank-abc-deal",
+      "link": "https://libyaobserver.ly/economy/lia-lafico-strengthen-asset-protection-through-bank-abc-deal",
       "source": "Libya Observer",
-      "published_hint": "2026-12-03"
+      "date": "2026-12-03"
     },
     {
       "title": "NOC: Libya loses more than $434m in oil revenue due to shutdowns",
-      "url": "https://libyaobserver.ly/economy/noc-libya-loses-more-434m-oil-revenue-due-shutdowns",
+      "link": "https://libyaobserver.ly/economy/noc-libya-loses-more-434m-oil-revenue-due-shutdowns",
       "source": "Libya Observer",
-      "published_hint": "2026-12-03"
+      "date": "2026-12-03"
     },
     {
       "title": "Libya announces 100% response rate to methane emissions alerts across all oil sites",
-      "url": "https://libyaobserver.ly/economy/libya-announces-100-response-rate-methane-emissions-alerts-across-all-oil-sites",
+      "link": "https://libyaobserver.ly/economy/libya-announces-100-response-rate-methane-emissions-alerts-across-all-oil-sites",
       "source": "Libya Observer",
-      "published_hint": "2026-12-02"
+      "date": "2026-12-02"
     },
     {
       "title": "Central Bank of Libya adopts recommendations to narrow exchange rate gap while maintaining official rate stability",
-      "url": "https://libyaobserver.ly/economy/central-bank-libya-adopts-recommendations-narrow-exchange-rate-gap-while-maintaining",
+      "link": "https://libyaobserver.ly/economy/central-bank-libya-adopts-recommendations-narrow-exchange-rate-gap-while-maintaining",
       "source": "Libya Observer",
-      "published_hint": "2026-11-30"
+      "date": "2026-11-30"
     },
     {
       "title": "National Oil Corporation reveals losses caused by closure of Hamada oil pipeline",
-      "url": "https://libyaobserver.ly/economy/national-oil-corporation-reveals-losses-caused-closure-hamada-oil-pipeline",
+      "link": "https://libyaobserver.ly/economy/national-oil-corporation-reveals-losses-caused-closure-hamada-oil-pipeline",
       "source": "Libya Observer",
-      "published_hint": "2026-11-22"
+      "date": "2026-11-22"
     }
-  ]
+  ],
+  "generated_at": "2026-12-05T12:51:34Z"
 }

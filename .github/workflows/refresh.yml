@@ -2,11 +2,16 @@ name: Refresh rates
 
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+# تشغيل واحد في كل مرة: لا يتداخل جلبان ولا يتعارض الـ push
+concurrency:
+  group: refresh-rates
+  cancel-in-progress: false
 
 jobs:
   refresh:
@@ -16,11 +21,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Scrape latest rates
+      - name: Refresh sources (writes only changed values)
         run: python3 refresh.py
-      - name: Build screen data files (latest.json + news.json)
+      - name: Build screen data files (latest.json, news.json, history.jsonl)
         run: python3 make_latest.py
-      - name: Commit fresh data
+      - name: Commit data only when values changed
         run: |
           git config user.name "dinar-rates-bot"
           git config user.email "bot@dinar-rates.local"
