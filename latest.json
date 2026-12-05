@@ -1,0 +1,315 @@
+{
+  "generated_at": "2026-12-04T16:39:07Z",
+  "parallel": {
+    "article_url": "https://www.libyaakhbar.com/business-news/2932467.html",
+    "article_title": "تغيير جديد.. ارتفاع أسعار صرف العملات الأجنبية مقابل الدينار في السوق الموازي (الجمعة 4 ديسمبر 2026)",
+    "rates": [
+      {
+        "key": "USD_CASH",
+        "label": "دولار أمريكي — كاش طرابلس",
+        "value": 11.34,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "USD_CASH_BENGHAZI",
+        "label": "دولار أمريكي — كاش بنغازي",
+        "value": 11.34,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "USD_CASH_ZLITEN",
+        "label": "دولار أمريكي — كاش زليتن",
+        "value": 11.34,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "EUR_CASH",
+        "label": "يورو — كاش",
+        "value": 12.29,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "GBP_CASH",
+        "label": "جنيه إسترليني — كاش",
+        "value": 14.5,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "TND_CASH",
+        "label": "الدينار التونسي — كاش",
+        "value": 3.15,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "JOD_CASH",
+        "label": "الدينار الأردني — كاش",
+        "value": 12.4,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "TRY_CASH",
+        "label": "الليرة التركية — كاش",
+        "value": 0.195,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "EGP_CASH",
+        "label": "الجنيه المصري — كاش",
+        "value": 0.165,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "USD_TRANSFER_TURKEY",
+        "label": "دولار أمريكي — حوالة إلى تركيا",
+        "value": 11.48,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "USD_TRANSFER_DUBAI",
+        "label": "دولار أمريكي — حوالة إلى دبي",
+        "value": 11.46,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "USD_CHEQUE_TRADE_DEVELOPMENT",
+        "label": "دولار أمريكي — صك مصرف التجارة والتنمية",
+        "value": 11.67,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "USD_CHEQUE_WAHDA",
+        "label": "دولار أمريكي — صك مصرف الوحدة",
+        "value": 11.67,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "USD_CHEQUE_JUMHOURIYA",
+        "label": "دولار أمريكي — صك مصرف الجمهورية",
+        "value": 11.66,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "USD_CHEQUE_NATIONAL_COMMERCIAL",
+        "label": "دولار أمريكي — صك المصرف التجاري الوطني",
+        "value": 11.66,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "USD_CHEQUE_DEVELOPMENT_BENGHAZI",
+        "label": "دولار أمريكي — صك مصرف التنمية (بنغازي)",
+        "value": 11.67,
+        "detail": "2026-12-04 12:33"
+      },
+      {
+        "key": "GOLD_18K",
+        "label": "ذهب عيار 18 (غرام)",
+        "value": 1020.0,
+        "detail": "دينار ليبي/غرام — 2026-12-04 12:33"
+      },
+      {
+        "key": "GOLD_21K",
+        "label": "ذهب عيار 21 (غرام)",
+        "value": 1190.0,
+        "detail": "دينار ليبي/غرام — 2026-12-04 12:33"
+      },
+      {
+        "key": "GOLD_MINT",
+        "label": "ذهب مسبوك (غرام)",
+        "value": 1035.0,
+        "detail": "دينار ليبي/غرام — 2026-12-04 12:33"
+      },
+      {
+        "key": "SILVER_TURKISH",
+        "label": "فضة تركية مسبوكة (غرام)",
+        "value": 16.2,
+        "detail": "دينار ليبي/غرام — 2026-12-04 12:33"
+      }
+    ]
+  },
+  "official": {
+    "effective_date": "2026-12-03",
+    "rates": [
+      {
+        "code": "USD",
+        "name": "الدولار الأمريكي",
+        "unit": 1,
+        "average": 6.509,
+        "buy": 6.4927,
+        "sell": 6.5253,
+        "per_unit": 6.509
+      },
+      {
+        "code": "EUR",
+        "name": "اليورو",
+        "unit": 1,
+        "average": 7.0424,
+        "buy": 7.0248,
+        "sell": 7.06,
+        "per_unit": 7.0424
+      },
+      {
+        "code": "GBP",
+        "name": "الجنيه الاسترليني",
+        "unit": 1,
+        "average": 8.4383,
+        "buy": 8.4172,
+        "sell": 8.4594,
+        "per_unit": 8.4383
+      },
+      {
+        "code": "CAD",
+        "name": "الدولار الكندي",
+        "unit": 1,
+        "average": 4.5626,
+        "buy": 4.5512,
+        "sell": 4.574,
+        "per_unit": 4.5626
+      },
+      {
+        "code": "AUD",
+        "name": "الدولار الاسترالي",
+        "unit": 1,
+        "average": 4.3125,
+        "buy": 4.3018,
+        "sell": 4.3233,
+        "per_unit": 4.3125
+      },
+      {
+        "code": "CHF",
+        "name": "الفرنك السويسري",
+        "unit": 1,
+        "average": 7.6397,
+        "buy": 7.6206,
+        "sell": 7.6588,
+        "per_unit": 7.6397
+      },
+      {
+        "code": "SEK",
+        "name": "الكرونر السويدي",
+        "unit": 1,
+        "average": 0.6282,
+        "buy": 0.6266,
+        "sell": 0.6298,
+        "per_unit": 0.6282
+      },
+      {
+        "code": "NOK",
+        "name": "الكرونر النرويجي",
+        "unit": 1,
+        "average": 0.6608,
+        "buy": 0.6591,
+        "sell": 0.6624,
+        "per_unit": 0.6608
+      },
+      {
+        "code": "DKK",
+        "name": "الكرونر الدنمركي",
+        "unit": 1,
+        "average": 0.9424,
+        "buy": 0.94,
+        "sell": 0.9447,
+        "per_unit": 0.9424
+      },
+      {
+        "code": "JPY",
+        "name": "الين الياباني",
+        "unit": 100,
+        "average": 4.04,
+        "buy": 4.03,
+        "sell": 4.05,
+        "per_unit": 0.0404
+      },
+      {
+        "code": "SAR",
+        "name": "الريال السعودي",
+        "unit": 1,
+        "average": 1.7343,
+        "buy": 1.7299,
+        "sell": 1.7386,
+        "per_unit": 1.7343
+      },
+      {
+        "code": "AED",
+        "name": "الدرهم الاماراتي",
+        "unit": 1,
+        "average": 1.7721,
+        "buy": 1.7677,
+        "sell": 1.7765,
+        "per_unit": 1.7721
+      },
+      {
+        "code": "TND",
+        "name": "الدينار التونسي",
+        "unit": 1,
+        "average": 2.1092,
+        "buy": 2.1039,
+        "sell": 2.1145,
+        "per_unit": 2.1092
+      },
+      {
+        "code": "DZD",
+        "name": "الدينار الجزائري",
+        "unit": 10,
+        "average": 0.472,
+        "buy": 0.471,
+        "sell": 0.473,
+        "per_unit": 0.0472
+      },
+      {
+        "code": "MAD",
+        "name": "الدرهم المغربي",
+        "unit": 1,
+        "average": 0.6431,
+        "buy": 0.6415,
+        "sell": 0.6447,
+        "per_unit": 0.6431
+      },
+      {
+        "code": "MRO",
+        "name": "اوقية موريتانية",
+        "unit": 100,
+        "average": 1.59,
+        "buy": 1.59,
+        "sell": 1.59,
+        "per_unit": 0.0159
+      },
+      {
+        "code": "XAF",
+        "name": "فرنك افريقي",
+        "unit": 1,
+        "average": 0.0107,
+        "buy": 0.0107,
+        "sell": 0.0108,
+        "per_unit": 0.0107
+      },
+      {
+        "code": "RUB",
+        "name": "الروبل الروسي",
+        "unit": 10,
+        "average": 0.786,
+        "buy": 0.786,
+        "sell": 0.786,
+        "per_unit": 0.0786
+      },
+      {
+        "code": "TRY",
+        "name": "الليرة التركية",
+        "unit": 1,
+        "average": 0.1279,
+        "buy": 0.1276,
+        "sell": 0.1282,
+        "per_unit": 0.1279
+      },
+      {
+        "code": "CNY",
+        "name": "الايوان الصيني",
+        "unit": 1,
+        "average": 0.977,
+        "buy": 0.9746,
+        "sell": 0.9795,
+        "per_unit": 0.977
+      }
+    ]
+  },
+  "reference_usd": 11.34
+}
