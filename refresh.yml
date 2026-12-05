@@ -1,0 +1,29 @@
+name: Refresh rates
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Scrape latest rates
+        run: python3 refresh.py
+      - name: Build screen data files (latest.json + news.json)
+        run: python3 make_latest.py
+      - name: Commit fresh data
+        run: |
+          git config user.name "dinar-rates-bot"
+          git config user.email "bot@dinar-rates.local"
+          git add data/
+          git diff --cached --quiet || git commit -m "Refresh rates [skip ci]"
+          git push
