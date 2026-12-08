@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T10:11:13Z",
+  "generated_at": "2026-12-08T09:51:25Z",
   "stale": true,
   "health": {
-    "generated_at": "2026-12-07T10:11:13Z",
+    "generated_at": "2026-12-08T09:51:25Z",
     "stale": true,
     "parallel_status": "stale",
     "parallel_count": 20,
     "official_count": 20,
-    "official_effective_date": "2026-12-07",
+    "official_effective_date": "2026-12-08",
     "news_count": 5,
     "news_within_24h": false,
     "sources": [
@@ -289,7 +289,7 @@
     ]
   },
   "official": {
-    "effective_date": "2026-12-07",
+    "effective_date": "2026-12-08",
     "source": "Central Bank of Libya",
     "url": "https://cbl.gov.ly/currency-exchange-rates/",
     "stale": false,
@@ -298,82 +298,82 @@
         "code": "USD",
         "name": "الدولار الأمريكي",
         "unit": 1,
-        "average": 6.506,
-        "buy": 6.4897,
-        "sell": 6.5222,
-        "per_unit": 6.506
+        "average": 6.4983,
+        "buy": 6.482,
+        "sell": 6.5145,
+        "per_unit": 6.4983
       },
       {
         "code": "EUR",
         "name": "اليورو",
         "unit": 1,
-        "average": 7.0456,
-        "buy": 7.028,
-        "sell": 7.0633,
-        "per_unit": 7.0456
+        "average": 7.0653,
+        "buy": 7.0476,
+        "sell": 7.0829,
+        "per_unit": 7.0653
       },
       {
         "code": "GBP",
         "name": "الجنيه الاسترليني",
         "unit": 1,
-        "average": 8.4532,
-        "buy": 8.4321,
-        "sell": 8.4743,
-        "per_unit": 8.4532
+        "average": 8.4426,
+        "buy": 8.4215,
+        "sell": 8.4637,
+        "per_unit": 8.4426
       },
       {
         "code": "CAD",
         "name": "الدولار الكندي",
         "unit": 1,
-        "average": 4.5727,
-        "buy": 4.5612,
-        "sell": 4.5841,
-        "per_unit": 4.5727
+        "average": 4.5573,
+        "buy": 4.5459,
+        "sell": 4.5687,
+        "per_unit": 4.5573
       },
       {
         "code": "AUD",
         "name": "الدولار الاسترالي",
         "unit": 1,
-        "average": 4.2839,
-        "buy": 4.2731,
-        "sell": 4.2946,
-        "per_unit": 4.2839
+        "average": 4.2713,
+        "buy": 4.2607,
+        "sell": 4.282,
+        "per_unit": 4.2713
       },
       {
         "code": "CHF",
         "name": "الفرنك السويسري",
         "unit": 1,
-        "average": 7.629,
-        "buy": 7.6099,
-        "sell": 7.648,
-        "per_unit": 7.629
+        "average": 7.6173,
+        "buy": 7.5982,
+        "sell": 7.6363,
+        "per_unit": 7.6173
       },
       {
         "code": "SEK",
         "name": "الكرونر السويدي",
         "unit": 1,
-        "average": 0.6272,
-        "buy": 0.6256,
-        "sell": 0.6288,
-        "per_unit": 0.6272
+        "average": 0.63,
+        "buy": 0.6285,
+        "sell": 0.6316,
+        "per_unit": 0.63
       },
       {
         "code": "NOK",
         "name": "الكرونر النرويجي",
         "unit": 1,
-        "average": 0.6561,
-        "buy": 0.6545,
-        "sell": 0.6578,
-        "per_unit": 0.6561
+        "average": 0.6566,
+        "buy": 0.655,
+        "sell": 0.6583,
+        "per_unit": 0.6566
       },
       {
         "code": "DKK",
         "name": "الكرونر الدنمركي",
         "unit": 1,
-        "average": 0.9428,
-        "buy": 0.9404,
-        "sell": 0.9451,
-        "per_unit": 0.9428
+        "average": 0.9454,
+        "buy": 0.9431,
+        "sell": 0.9478,
+        "per_unit": 0.9454
       },
       {
         "code": "JPY",
@@ -388,46 +388,46 @@
         "code": "SAR",
         "name": "الريال السعودي",
         "unit": 1,
-        "average": 1.7333,
-        "buy": 1.729,
-        "sell": 1.7376,
-        "per_unit": 1.7333
+        "average": 1.7309,
+        "buy": 1.7265,
+        "sell": 1.7352,
+        "per_unit": 1.7309
       },
       {
         "code": "AED",
         "name": "الدرهم الاماراتي",
         "unit": 1,
-        "average": 1.7713,
-        "buy": 1.7669,
-        "sell": 1.7757,
-        "per_unit": 1.7713
+        "average": 1.7692,
+        "buy": 1.7648,
+        "sell": 1.7736,
+        "per_unit": 1.7692
       },
       {
         "code": "TND",
         "name": "الدينار التونسي",
         "unit": 1,
-        "average": 2.1049,
-        "buy": 2.0996,
-        "sell": 2.1102,
-        "per_unit": 2.1049
+        "average": 2.1062,
+        "buy": 2.101,
+        "sell": 2.1115,
+        "per_unit": 2.1062
       },
       {
         "code": "DZD",
         "name": "الدينار الجزائري",
         "unit": 10,
-        "average": 0.47,
-        "buy": 0.469,
+        "average": 0.469,
+        "buy": 0.468,
         "sell": 0.471,
-        "per_unit": 0.047
+        "per_unit": 0.0469
       },
       {
         "code": "MAD",
         "name": "الدرهم المغربي",
         "unit": 1,
-        "average": 0.6403,
-        "buy": 0.6387,
-        "sell": 0.6419,
-        "per_unit": 0.6403
+        "average": 0.6406,
+        "buy": 0.639,
+        "sell": 0.6422,
+        "per_unit": 0.6406
       },
       {
         "code": "MRO",
@@ -442,37 +442,37 @@
         "code": "XAF",
         "name": "فرنك افريقي",
         "unit": 1,
-        "average": 0.0107,
+        "average": 0.0108,
         "buy": 0.0107,
         "sell": 0.0108,
-        "per_unit": 0.0107
+        "per_unit": 0.0108
       },
       {
         "code": "RUB",
         "name": "الروبل الروسي",
         "unit": 10,
-        "average": 0.785,
-        "buy": 0.785,
-        "sell": 0.785,
-        "per_unit": 0.0785
+        "average": 0.78,
+        "buy": 0.78,
+        "sell": 0.78,
+        "per_unit": 0.078
       },
       {
         "code": "TRY",
         "name": "الليرة التركية",
         "unit": 1,
-        "average": 0.1275,
-        "buy": 0.1272,
-        "sell": 0.1278,
-        "per_unit": 0.1275
+        "average": 0.1273,
+        "buy": 0.127,
+        "sell": 0.1276,
+        "per_unit": 0.1273
       },
       {
         "code": "CNY",
         "name": "الايوان الصيني",
         "unit": 1,
-        "average": 0.9758,
-        "buy": 0.9734,
-        "sell": 0.9783,
-        "per_unit": 0.9758
+        "average": 0.9739,
+        "buy": 0.9714,
+        "sell": 0.9763,
+        "per_unit": 0.9739
       }
     ]
   },
