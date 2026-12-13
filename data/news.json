@@ -1,9 +1,15 @@
 {
   "count": 5,
-  "newest_date": "2026-12-12",
-  "newer_than_24h": false,
-  "flag": "no_item_newer_than_24h",
+  "newest_date": "2026-12-13",
+  "newer_than_24h": true,
+  "flag": null,
   "items": [
+    {
+      "title": "Libya prioritises replacement of 700km Waha oil pipeline",
+      "link": "https://libyaobserver.ly/economy/libya-prioritises-replacement-700km-waha-oil-pipeline",
+      "source": "Libya Observer",
+      "date": "2026-12-13"
+    },
     {
       "title": "Central Bank, UN discuss combating money laundering and terrorist financing",
       "link": "https://libyaobserver.ly/economy/central-bank-un-discuss-combating-money-laundering-and-terrorist-financing",
@@ -27,13 +33,7 @@
       "link": "https://libyaobserver.ly/economy/libya-announces-100-response-rate-methane-emissions-alerts-across-all-oil-sites",
       "source": "Libya Observer",
       "date": "2026-12-02"
-    },
-    {
-      "title": "Central Bank of Libya adopts recommendations to narrow exchange rate gap while maintaining official rate stability",
-      "link": "https://libyaobserver.ly/economy/central-bank-libya-adopts-recommendations-narrow-exchange-rate-gap-while-maintaining",
-      "source": "Libya Observer",
-      "date": "2026-11-30"
     }
   ],
-  "generated_at": "2026-12-13T02:09:42Z"
+  "generated_at": "2026-12-13T16:23:39Z"
 }
