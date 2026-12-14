@@ -1,8 +1,8 @@
 {
   "count": 5,
   "newest_date": "2026-12-13",
-  "newer_than_24h": true,
-  "flag": null,
+  "newer_than_24h": false,
+  "flag": "no_item_newer_than_24h",
   "items": [
     {
       "title": "Libya prioritises replacement of 700km Waha oil pipeline",
@@ -35,5 +35,5 @@
       "date": "2026-12-02"
     }
   ],
-  "generated_at": "2026-12-13T16:23:39Z"
+  "generated_at": "2026-12-14T06:37:52Z"
 }
