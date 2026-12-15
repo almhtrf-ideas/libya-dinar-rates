@@ -1,9 +1,15 @@
 {
   "count": 5,
-  "newest_date": "2026-12-13",
+  "newest_date": "2026-12-14",
   "newer_than_24h": false,
   "flag": "no_item_newer_than_24h",
   "items": [
+    {
+      "title": "NOC reports $56.7 million in losses from Hamada oil field shutdown",
+      "link": "https://libyaobserver.ly/economy/noc-reports-567-million-losses-hamada-oil-field-shutdown",
+      "source": "Libya Observer",
+      "date": "2026-12-14"
+    },
     {
       "title": "Libya prioritises replacement of 700km Waha oil pipeline",
       "link": "https://libyaobserver.ly/economy/libya-prioritises-replacement-700km-waha-oil-pipeline",
@@ -27,13 +33,7 @@
       "link": "https://libyaobserver.ly/economy/noc-libya-loses-more-434m-oil-revenue-due-shutdowns",
       "source": "Libya Observer",
       "date": "2026-12-03"
-    },
-    {
-      "title": "Libya announces 100% response rate to methane emissions alerts across all oil sites",
-      "link": "https://libyaobserver.ly/economy/libya-announces-100-response-rate-methane-emissions-alerts-across-all-oil-sites",
-      "source": "Libya Observer",
-      "date": "2026-12-02"
     }
   ],
-  "generated_at": "2026-12-14T06:37:52Z"
+  "generated_at": "2026-12-15T03:06:54Z"
 }
