@@ -1,9 +1,15 @@
 {
   "count": 5,
-  "newest_date": "2026-12-14",
-  "newer_than_24h": false,
-  "flag": "no_item_newer_than_24h",
+  "newest_date": "2026-12-16",
+  "newer_than_24h": true,
+  "flag": null,
   "items": [
+    {
+      "title": "CBL, IMF continue preparatory talks for 2027 consultations",
+      "link": "https://libyaobserver.ly/economy/cbl-imf-continue-preparatory-talks-2027-consultations",
+      "source": "Libya Observer",
+      "date": "2026-12-16"
+    },
     {
       "title": "NOC reports $56.7 million in losses from Hamada oil field shutdown",
       "link": "https://libyaobserver.ly/economy/noc-reports-567-million-losses-hamada-oil-field-shutdown",
@@ -27,13 +33,7 @@
       "link": "https://libyaobserver.ly/economy/lia-lafico-strengthen-asset-protection-through-bank-abc-deal",
       "source": "Libya Observer",
       "date": "2026-12-03"
-    },
-    {
-      "title": "NOC: Libya loses more than $434m in oil revenue due to shutdowns",
-      "link": "https://libyaobserver.ly/economy/noc-libya-loses-more-434m-oil-revenue-due-shutdowns",
-      "source": "Libya Observer",
-      "date": "2026-12-03"
     }
   ],
-  "generated_at": "2026-12-15T03:06:54Z"
+  "generated_at": "2026-12-16T20:07:47Z"
 }
