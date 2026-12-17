@@ -1,8 +1,8 @@
 {
   "count": 5,
   "newest_date": "2026-12-16",
-  "newer_than_24h": true,
-  "flag": null,
+  "newer_than_24h": false,
+  "flag": "no_item_newer_than_24h",
   "items": [
     {
       "title": "CBL, IMF continue preparatory talks for 2027 consultations",
@@ -35,5 +35,5 @@
       "date": "2026-12-03"
     }
   ],
-  "generated_at": "2026-12-16T20:07:47Z"
+  "generated_at": "2026-12-17T01:30:26Z"
 }

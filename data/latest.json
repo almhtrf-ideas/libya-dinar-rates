@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T20:07:47Z",
+  "generated_at": "2026-12-17T01:30:26Z",
   "stale": true,
   "health": {
-    "generated_at": "2026-12-16T20:07:47Z",
+    "generated_at": "2026-12-17T01:30:26Z",
     "stale": true,
     "parallel_status": "stale",
     "parallel_count": 20,
     "official_count": 20,
     "official_effective_date": "2026-12-16",
     "news_count": 5,
-    "news_within_24h": true,
+    "news_within_24h": false,
     "sources": [
       {
         "name": "libyaakhbar.com",
