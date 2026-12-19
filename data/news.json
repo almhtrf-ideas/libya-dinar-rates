@@ -1,8 +1,8 @@
 {
   "count": 5,
   "newest_date": "2026-12-19",
-  "newer_than_24h": true,
-  "flag": null,
+  "newer_than_24h": false,
+  "flag": "no_item_newer_than_24h",
   "items": [
     {
       "title": "CBL announces conclusion of preliminary talks with IMF ahead of Article IV consultations",
@@ -35,5 +35,5 @@
       "date": "2026-12-14"
     }
   ],
-  "generated_at": "2026-12-19T19:13:05Z"
+  "generated_at": "2026-12-19T22:25:23Z"
 }
