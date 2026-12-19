@@ -1,9 +1,27 @@
 {
   "count": 5,
-  "newest_date": "2026-12-16",
-  "newer_than_24h": false,
-  "flag": "no_item_newer_than_24h",
+  "newest_date": "2026-12-19",
+  "newer_than_24h": true,
+  "flag": null,
   "items": [
+    {
+      "title": "CBL announces conclusion of preliminary talks with IMF ahead of Article IV consultations",
+      "link": "https://libyaobserver.ly/economy/cbl-announces-conclusion-preliminary-talks-imf-ahead-article-iv-consultations",
+      "source": "Libya Observer",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "GNU delegation reviews in London opportunities to increase oil and gas production",
+      "link": "https://libyaobserver.ly/economy/gnu-delegation-reviews-london-opportunities-increase-oil-and-gas-production",
+      "source": "Libya Observer",
+      "date": "2026-12-19"
+    },
+    {
+      "title": "Reuters: US suspension of CBL transfers restricts Libya’s access to billions of dollars in foreign exchange reserves",
+      "link": "https://libyaobserver.ly/economy/reuters-us-suspension-cbl-transfers-restricts-libyas-access-billions-dollars-foreign",
+      "source": "Libya Observer",
+      "date": "2026-12-19"
+    },
     {
       "title": "CBL, IMF continue preparatory talks for 2027 consultations",
       "link": "https://libyaobserver.ly/economy/cbl-imf-continue-preparatory-talks-2027-consultations",
@@ -15,25 +33,7 @@
       "link": "https://libyaobserver.ly/economy/noc-reports-567-million-losses-hamada-oil-field-shutdown",
       "source": "Libya Observer",
       "date": "2026-12-14"
-    },
-    {
-      "title": "Libya prioritises replacement of 700km Waha oil pipeline",
-      "link": "https://libyaobserver.ly/economy/libya-prioritises-replacement-700km-waha-oil-pipeline",
-      "source": "Libya Observer",
-      "date": "2026-12-13"
-    },
-    {
-      "title": "Central Bank, UN discuss combating money laundering and terrorist financing",
-      "link": "https://libyaobserver.ly/economy/central-bank-un-discuss-combating-money-laundering-and-terrorist-financing",
-      "source": "Libya Observer",
-      "date": "2026-12-12"
-    },
-    {
-      "title": "LIA, LAFICO strengthen asset protection through Bank ABC deal",
-      "link": "https://libyaobserver.ly/economy/lia-lafico-strengthen-asset-protection-through-bank-abc-deal",
-      "source": "Libya Observer",
-      "date": "2026-12-03"
     }
   ],
-  "generated_at": "2026-12-17T01:30:26Z"
+  "generated_at": "2026-12-19T19:13:05Z"
 }
