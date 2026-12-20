@@ -1,9 +1,15 @@
 {
   "count": 5,
-  "newest_date": "2026-12-19",
-  "newer_than_24h": false,
-  "flag": "no_item_newer_than_24h",
+  "newest_date": "2026-12-20",
+  "newer_than_24h": true,
+  "flag": null,
   "items": [
+    {
+      "title": "Central Bank governor announces roadmap outlining economic reform priorities",
+      "link": "https://libyaobserver.ly/economy/central-bank-governor-announces-roadmap-outlining-economic-reform-priorities",
+      "source": "Libya Observer",
+      "date": "2026-12-20"
+    },
     {
       "title": "CBL announces conclusion of preliminary talks with IMF ahead of Article IV consultations",
       "link": "https://libyaobserver.ly/economy/cbl-announces-conclusion-preliminary-talks-imf-ahead-article-iv-consultations",
@@ -27,13 +33,7 @@
       "link": "https://libyaobserver.ly/economy/cbl-imf-continue-preparatory-talks-2027-consultations",
       "source": "Libya Observer",
       "date": "2026-12-16"
-    },
-    {
-      "title": "NOC reports $56.7 million in losses from Hamada oil field shutdown",
-      "link": "https://libyaobserver.ly/economy/noc-reports-567-million-losses-hamada-oil-field-shutdown",
-      "source": "Libya Observer",
-      "date": "2026-12-14"
     }
   ],
-  "generated_at": "2026-12-19T22:25:23Z"
+  "generated_at": "2026-12-20T17:40:01Z"
 }
