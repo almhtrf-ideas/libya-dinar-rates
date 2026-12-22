@@ -1,8 +1,8 @@
 {
   "count": 5,
   "newest_date": "2026-12-22",
-  "newer_than_24h": true,
-  "flag": null,
+  "newer_than_24h": false,
+  "flag": "no_item_newer_than_24h",
   "items": [
     {
       "title": "IMF: $6 billion of Libya’s reserves evaporated in 11 months, budget deficit exceeds 25%",
@@ -35,5 +35,5 @@
       "date": "2026-12-19"
     }
   ],
-  "generated_at": "2026-12-22T17:50:00Z"
+  "generated_at": "2026-12-22T22:42:11Z"
 }
