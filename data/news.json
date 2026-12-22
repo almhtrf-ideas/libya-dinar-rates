@@ -1,9 +1,15 @@
 {
   "count": 5,
-  "newest_date": "2026-12-20",
-  "newer_than_24h": false,
-  "flag": "no_item_newer_than_24h",
+  "newest_date": "2026-12-22",
+  "newer_than_24h": true,
+  "flag": null,
   "items": [
+    {
+      "title": "IMF: $6 billion of Libya’s reserves evaporated in 11 months, budget deficit exceeds 25%",
+      "link": "https://libyaobserver.ly/economy/imf-6-billion-libyas-reserves-evaporated-11-months-budget-deficit-exceeds-25",
+      "source": "Libya Observer",
+      "date": "2026-12-22"
+    },
     {
       "title": "Central Bank governor announces roadmap outlining economic reform priorities",
       "link": "https://libyaobserver.ly/economy/central-bank-governor-announces-roadmap-outlining-economic-reform-priorities",
@@ -27,13 +33,7 @@
       "link": "https://libyaobserver.ly/economy/reuters-us-suspension-cbl-transfers-restricts-libyas-access-billions-dollars-foreign",
       "source": "Libya Observer",
       "date": "2026-12-19"
-    },
-    {
-      "title": "CBL, IMF continue preparatory talks for 2027 consultations",
-      "link": "https://libyaobserver.ly/economy/cbl-imf-continue-preparatory-talks-2027-consultations",
-      "source": "Libya Observer",
-      "date": "2026-12-16"
     }
   ],
-  "generated_at": "2026-12-21T00:19:42Z"
+  "generated_at": "2026-12-22T17:50:00Z"
 }
