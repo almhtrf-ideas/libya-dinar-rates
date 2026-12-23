@@ -1,8 +1,8 @@
 {
   "count": 5,
   "newest_date": "2026-12-23",
-  "newer_than_24h": true,
-  "flag": null,
+  "newer_than_24h": false,
+  "flag": "no_item_newer_than_24h",
   "items": [
     {
       "title": "Libya’s HoR postpones discussions on oil revenues and fuel distribution until next week",
@@ -35,5 +35,5 @@
       "date": "2026-12-19"
     }
   ],
-  "generated_at": "2026-12-23T17:42:32Z"
+  "generated_at": "2026-12-23T22:30:09Z"
 }
