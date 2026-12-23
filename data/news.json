@@ -1,9 +1,15 @@
 {
   "count": 5,
-  "newest_date": "2026-12-22",
-  "newer_than_24h": false,
-  "flag": "no_item_newer_than_24h",
+  "newest_date": "2026-12-23",
+  "newer_than_24h": true,
+  "flag": null,
   "items": [
+    {
+      "title": "Libya’s HoR postpones discussions on oil revenues and fuel distribution until next week",
+      "link": "https://libyaobserver.ly/economy/libyas-hor-postpones-discussions-oil-revenues-and-fuel-distribution-until-next-week",
+      "source": "Libya Observer",
+      "date": "2026-12-23"
+    },
     {
       "title": "IMF: $6 billion of Libya’s reserves evaporated in 11 months, budget deficit exceeds 25%",
       "link": "https://libyaobserver.ly/economy/imf-6-billion-libyas-reserves-evaporated-11-months-budget-deficit-exceeds-25",
@@ -27,13 +33,7 @@
       "link": "https://libyaobserver.ly/economy/gnu-delegation-reviews-london-opportunities-increase-oil-and-gas-production",
       "source": "Libya Observer",
       "date": "2026-12-19"
-    },
-    {
-      "title": "Reuters: US suspension of CBL transfers restricts Libya’s access to billions of dollars in foreign exchange reserves",
-      "link": "https://libyaobserver.ly/economy/reuters-us-suspension-cbl-transfers-restricts-libyas-access-billions-dollars-foreign",
-      "source": "Libya Observer",
-      "date": "2026-12-19"
     }
   ],
-  "generated_at": "2026-12-22T22:42:11Z"
+  "generated_at": "2026-12-23T17:42:32Z"
 }
