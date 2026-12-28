@@ -1,8 +1,8 @@
 {
   "source": "Central Bank of Libya",
   "source_url": "https://cbl.gov.ly/currency-exchange-rates/",
-  "last_sync_at": "2026-12-27T09:45:22Z",
-  "effective_date": "2026-12-27",
+  "last_sync_at": "2026-12-28T08:39:18Z",
+  "effective_date": "2026-12-28",
   "stale": false,
   "count": 20,
   "rates": [
@@ -12,18 +12,18 @@
       "quote": "LYD",
       "description": "الدولار الأمريكي",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "دولار واحد",
       "unit_size": 1,
-      "rate": "6.5413",
-      "buy": "6.5250",
-      "sell": "6.5577",
-      "inverse_rate": "0.1529",
-      "per_lyd": "0.1529",
+      "rate": "6.5468",
+      "buy": "6.5305",
+      "sell": "6.5632",
+      "inverse_rate": "0.1527",
+      "per_lyd": "0.1527",
       "published": {
-        "average": "6.5413",
-        "buy": "6.5250",
-        "sell": "6.5577"
+        "average": "6.5468",
+        "buy": "6.5305",
+        "sell": "6.5632"
       }
     },
     {
@@ -32,18 +32,18 @@
       "quote": "LYD",
       "description": "اليورو",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "يورو واحد",
       "unit_size": 1,
-      "rate": "7.0023",
-      "buy": "6.9848",
-      "sell": "7.0198",
-      "inverse_rate": "0.1428",
-      "per_lyd": "0.1428",
+      "rate": "6.9982",
+      "buy": "6.9807",
+      "sell": "7.0157",
+      "inverse_rate": "0.1429",
+      "per_lyd": "0.1429",
       "published": {
-        "average": "7.0023",
-        "buy": "6.9848",
-        "sell": "7.0198"
+        "average": "6.9982",
+        "buy": "6.9807",
+        "sell": "7.0157"
       }
     },
     {
@@ -52,18 +52,18 @@
       "quote": "LYD",
       "description": "الجنيه الاسترليني",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "جنيه واحد",
       "unit_size": 1,
-      "rate": "8.3666",
-      "buy": "8.3457",
-      "sell": "8.3875",
-      "inverse_rate": "0.1195",
-      "per_lyd": "0.1195",
+      "rate": "8.3629",
+      "buy": "8.3420",
+      "sell": "8.3838",
+      "inverse_rate": "0.1196",
+      "per_lyd": "0.1196",
       "published": {
-        "average": "8.3666",
-        "buy": "8.3457",
-        "sell": "8.3875"
+        "average": "8.3629",
+        "buy": "8.3420",
+        "sell": "8.3838"
       }
     },
     {
@@ -72,18 +72,18 @@
       "quote": "LYD",
       "description": "الدولار الكندي",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "دولار واحد",
       "unit_size": 1,
-      "rate": "4.5581",
-      "buy": "4.5467",
-      "sell": "4.5695",
-      "inverse_rate": "0.2194",
-      "per_lyd": "0.2194",
+      "rate": "4.5630",
+      "buy": "4.5516",
+      "sell": "4.5745",
+      "inverse_rate": "0.2192",
+      "per_lyd": "0.2192",
       "published": {
-        "average": "4.5581",
-        "buy": "4.5467",
-        "sell": "4.5695"
+        "average": "4.5630",
+        "buy": "4.5516",
+        "sell": "4.5745"
       }
     },
     {
@@ -92,18 +92,18 @@
       "quote": "LYD",
       "description": "الدولار الاسترالي",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "دولار واحد",
       "unit_size": 1,
-      "rate": "4.2622",
-      "buy": "4.2515",
-      "sell": "4.2728",
-      "inverse_rate": "0.2346",
-      "per_lyd": "0.2346",
+      "rate": "4.2528",
+      "buy": "4.2422",
+      "sell": "4.2635",
+      "inverse_rate": "0.2351",
+      "per_lyd": "0.2351",
       "published": {
-        "average": "4.2622",
-        "buy": "4.2515",
-        "sell": "4.2728"
+        "average": "4.2528",
+        "buy": "4.2422",
+        "sell": "4.2635"
       }
     },
     {
@@ -112,18 +112,18 @@
       "quote": "LYD",
       "description": "الفرنك السويسري",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "فرنك واحد",
       "unit_size": 1,
-      "rate": "7.5825",
-      "buy": "7.5636",
-      "sell": "7.6015",
-      "inverse_rate": "0.1319",
-      "per_lyd": "0.1319",
+      "rate": "7.5738",
+      "buy": "7.5549",
+      "sell": "7.5928",
+      "inverse_rate": "0.1320",
+      "per_lyd": "0.1320",
       "published": {
-        "average": "7.5825",
-        "buy": "7.5636",
-        "sell": "7.6015"
+        "average": "7.5738",
+        "buy": "7.5549",
+        "sell": "7.5928"
       }
     },
     {
@@ -132,18 +132,18 @@
       "quote": "LYD",
       "description": "الكرونر السويدي",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "كرونر واحد",
       "unit_size": 1,
-      "rate": "0.6235",
-      "buy": "0.6219",
-      "sell": "0.6251",
-      "inverse_rate": "1.6038",
-      "per_lyd": "1.6038",
+      "rate": "0.6223",
+      "buy": "0.6208",
+      "sell": "0.6239",
+      "inverse_rate": "1.6069",
+      "per_lyd": "1.6069",
       "published": {
-        "average": "0.6235",
-        "buy": "0.6219",
-        "sell": "0.6251"
+        "average": "0.6223",
+        "buy": "0.6208",
+        "sell": "0.6239"
       }
     },
     {
@@ -152,18 +152,18 @@
       "quote": "LYD",
       "description": "الكرونر النرويجي",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "كرونر واحد",
       "unit_size": 1,
-      "rate": "0.6577",
-      "buy": "0.6561",
-      "sell": "0.6594",
-      "inverse_rate": "1.5205",
-      "per_lyd": "1.5205",
+      "rate": "0.6567",
+      "buy": "0.6550",
+      "sell": "0.6583",
+      "inverse_rate": "1.5228",
+      "per_lyd": "1.5228",
       "published": {
-        "average": "0.6577",
-        "buy": "0.6561",
-        "sell": "0.6594"
+        "average": "0.6567",
+        "buy": "0.6550",
+        "sell": "0.6583"
       }
     },
     {
@@ -172,18 +172,18 @@
       "quote": "LYD",
       "description": "الكرونر الدنمركي",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "كرونر واحد",
       "unit_size": 1,
-      "rate": "0.9368",
-      "buy": "0.9345",
-      "sell": "0.9392",
-      "inverse_rate": "1.0675",
-      "per_lyd": "1.0675",
+      "rate": "0.9362",
+      "buy": "0.9339",
+      "sell": "0.9386",
+      "inverse_rate": "1.0681",
+      "per_lyd": "1.0681",
       "published": {
-        "average": "0.9368",
-        "buy": "0.9345",
-        "sell": "0.9392"
+        "average": "0.9362",
+        "buy": "0.9339",
+        "sell": "0.9386"
       }
     },
     {
@@ -192,18 +192,18 @@
       "quote": "LYD",
       "description": "الين الياباني",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "100 ين",
       "unit_size": 100,
-      "rate": "0.0404",
-      "buy": "0.0403",
-      "sell": "0.0405",
-      "inverse_rate": "24.7525",
-      "per_lyd": "24.7525",
+      "rate": "0.0403",
+      "buy": "0.0402",
+      "sell": "0.0404",
+      "inverse_rate": "24.8139",
+      "per_lyd": "24.8139",
       "published": {
-        "average": "4.0400",
-        "buy": "4.0300",
-        "sell": "4.0500"
+        "average": "4.0300",
+        "buy": "4.0200",
+        "sell": "4.0400"
       }
     },
     {
@@ -212,18 +212,18 @@
       "quote": "LYD",
       "description": "الريال السعودي",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "ريال واحد",
       "unit_size": 1,
-      "rate": "1.7427",
-      "buy": "1.7384",
-      "sell": "1.7471",
-      "inverse_rate": "0.5738",
-      "per_lyd": "0.5738",
+      "rate": "1.7442",
+      "buy": "1.7398",
+      "sell": "1.7486",
+      "inverse_rate": "0.5733",
+      "per_lyd": "0.5733",
       "published": {
-        "average": "1.7427",
-        "buy": "1.7384",
-        "sell": "1.7471"
+        "average": "1.7442",
+        "buy": "1.7398",
+        "sell": "1.7486"
       }
     },
     {
@@ -232,18 +232,18 @@
       "quote": "LYD",
       "description": "الدرهم الاماراتي",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "درهم واحد",
       "unit_size": 1,
-      "rate": "1.7809",
-      "buy": "1.7764",
-      "sell": "1.7853",
-      "inverse_rate": "0.5615",
-      "per_lyd": "0.5615",
+      "rate": "1.7824",
+      "buy": "1.7780",
+      "sell": "1.7869",
+      "inverse_rate": "0.5610",
+      "per_lyd": "0.5610",
       "published": {
-        "average": "1.7809",
-        "buy": "1.7764",
-        "sell": "1.7853"
+        "average": "1.7824",
+        "buy": "1.7780",
+        "sell": "1.7869"
       }
     },
     {
@@ -252,18 +252,18 @@
       "quote": "LYD",
       "description": "الدينار التونسي",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "دينار واحد",
       "unit_size": 1,
-      "rate": "2.0922",
-      "buy": "2.0870",
-      "sell": "2.0975",
-      "inverse_rate": "0.4780",
-      "per_lyd": "0.4780",
+      "rate": "2.0909",
+      "buy": "2.0857",
+      "sell": "2.0962",
+      "inverse_rate": "0.4783",
+      "per_lyd": "0.4783",
       "published": {
-        "average": "2.0922",
-        "buy": "2.0870",
-        "sell": "2.0975"
+        "average": "2.0909",
+        "buy": "2.0857",
+        "sell": "2.0962"
       }
     },
     {
@@ -272,18 +272,18 @@
       "quote": "LYD",
       "description": "الدينار الجزائري",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "10 دينار",
       "unit_size": 10,
       "rate": "0.0467",
       "buy": "0.0466",
-      "sell": "0.0468",
+      "sell": "0.0469",
       "inverse_rate": "21.4133",
       "per_lyd": "21.4133",
       "published": {
         "average": "0.4670",
         "buy": "0.4660",
-        "sell": "0.4680"
+        "sell": "0.4690"
       }
     },
     {
@@ -292,18 +292,18 @@
       "quote": "LYD",
       "description": "الدرهم المغربي",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "درهم واحد",
       "unit_size": 1,
-      "rate": "0.6359",
-      "buy": "0.6343",
-      "sell": "0.6375",
-      "inverse_rate": "1.5726",
-      "per_lyd": "1.5726",
+      "rate": "0.6371",
+      "buy": "0.6355",
+      "sell": "0.6387",
+      "inverse_rate": "1.5696",
+      "per_lyd": "1.5696",
       "published": {
-        "average": "0.6359",
-        "buy": "0.6343",
-        "sell": "0.6375"
+        "average": "0.6371",
+        "buy": "0.6355",
+        "sell": "0.6387"
       }
     },
     {
@@ -312,7 +312,7 @@
       "quote": "LYD",
       "description": "اوقية موريتانية",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "100 اوقية",
       "unit_size": 100,
       "rate": "0.0160",
@@ -332,7 +332,7 @@
       "quote": "LYD",
       "description": "فرنك افريقي",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "فرنـك",
       "unit_size": 1,
       "rate": "0.0107",
@@ -352,7 +352,7 @@
       "quote": "LYD",
       "description": "الروبل الروسي",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "10 روبل",
       "unit_size": 10,
       "rate": "0.0800",
@@ -372,18 +372,18 @@
       "quote": "LYD",
       "description": "الليرة التركية",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "ليـرة",
       "unit_size": 1,
       "rate": "0.1267",
       "buy": "0.1264",
-      "sell": "0.1270",
+      "sell": "0.1271",
       "inverse_rate": "7.8927",
       "per_lyd": "7.8927",
       "published": {
         "average": "0.1267",
         "buy": "0.1264",
-        "sell": "0.1270"
+        "sell": "0.1271"
       }
     },
     {
@@ -392,18 +392,18 @@
       "quote": "LYD",
       "description": "الايوان الصيني",
       "market_type": "official",
-      "effective_date": "2026-12-27",
+      "effective_date": "2026-12-28",
       "unit": "إيوان واحد",
       "unit_size": 1,
-      "rate": "0.9793",
-      "buy": "0.9769",
-      "sell": "0.9818",
-      "inverse_rate": "1.0211",
-      "per_lyd": "1.0211",
+      "rate": "0.9792",
+      "buy": "0.9768",
+      "sell": "0.9817",
+      "inverse_rate": "1.0212",
+      "per_lyd": "1.0212",
       "published": {
-        "average": "0.9793",
-        "buy": "0.9769",
-        "sell": "0.9818"
+        "average": "0.9792",
+        "buy": "0.9768",
+        "sell": "0.9817"
       }
     }
   ],
