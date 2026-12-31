@@ -1,8 +1,8 @@
 {
   "count": 5,
   "newest_date": "2026-12-30",
-  "newer_than_24h": true,
-  "flag": null,
+  "newer_than_24h": false,
+  "flag": "no_item_newer_than_24h",
   "items": [
     {
       "title": "NOC: 90% of oil production targets achieved in 2026",
@@ -35,5 +35,5 @@
       "date": "2026-12-19"
     }
   ],
-  "generated_at": "2026-12-30T19:51:21Z"
+  "generated_at": "2026-12-31T00:51:10Z"
 }
