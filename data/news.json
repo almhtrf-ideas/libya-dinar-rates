@@ -1,9 +1,15 @@
 {
   "count": 5,
-  "newest_date": "2026-12-30",
-  "newer_than_24h": false,
-  "flag": "no_item_newer_than_24h",
+  "newest_date": "2027-01-02",
+  "newer_than_24h": true,
+  "flag": null,
   "items": [
+    {
+      "title": "CBL discusses new foreign currency measures for 2027",
+      "link": "https://libyaobserver.ly/economy/cbl-discusses-new-foreign-currency-measures-2027",
+      "source": "Libya Observer",
+      "date": "2027-01-02"
+    },
     {
       "title": "NOC: 90% of oil production targets achieved in 2026",
       "link": "https://libyaobserver.ly/economy/noc-90-oil-production-targets-achieved-2026",
@@ -27,13 +33,7 @@
       "link": "https://libyaobserver.ly/economy/central-bank-governor-announces-roadmap-outlining-economic-reform-priorities",
       "source": "Libya Observer",
       "date": "2026-12-20"
-    },
-    {
-      "title": "CBL announces conclusion of preliminary talks with IMF ahead of Article IV consultations",
-      "link": "https://libyaobserver.ly/economy/cbl-announces-conclusion-preliminary-talks-imf-ahead-article-iv-consultations",
-      "source": "Libya Observer",
-      "date": "2026-12-19"
     }
   ],
-  "generated_at": "2026-12-31T00:51:10Z"
+  "generated_at": "2027-01-02T11:55:11Z"
 }
